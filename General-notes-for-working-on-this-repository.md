@@ -6,7 +6,7 @@
 
 ### Process for changes requiring a pull request to upstream:
 
-1. git checkout master_2020. git pull upstream/master_2020 if need be.
+1. `git checkout master_2020`. `git pull upstream/master_2020` if need be.
 2. Add an 'issue' giving details of changes and reasons.
-2. git branch issuenumberX. Create branch for code changes. Make the changes and commit.
+2. `git branch issuenumberX`. Create branch for code changes. Make the changes and commit.
 3. Create pull request to upstream if changes are likely to be beneficial.

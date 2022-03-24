@@ -9,5 +9,5 @@
 1. `git checkout master_2020`. `git pull upstream/master_2020` if need be.
 2. Add an 'issue' giving details of changes and reasons.
 2. `git branch issuenumberX`. So a branch for https://github.com/redcuillin/simpleinvoices/issues/8 would be something like 'issue8' or 'issuenumber8'.
-3. Merge the issue branch into redcuillin_master, so that this branch contains all changes, even if they are not accepted by upstream.
+3. Merge the issue branch into `redcuillin_master`, so that this branch contains all changes, even if they are not accepted by upstream.
 3. Create pull request to upstream if changes are likely to be beneficial.
